@@ -1,0 +1,232 @@
+{
+ "pref": "群馬県",
+ "title": "群馬の電車 24時間",
+ "short": "群馬の電車24時間",
+ "app": "GunmaRail24h",
+ "EX": 1.6,
+ "use": [
+  "JR-East.Takasaki",
+  "JR-East.Joetsu",
+  "JR-East.Agatsuma",
+  "JR-East.Ryomo",
+  "JR-East.Shinetsu",
+  "JR-East.Hachiko",
+  "Tobu.Isesaki",
+  "Tobu.Kiryu",
+  "Tobu.Koizumi",
+  "Tobu.KoizumiBranch",
+  "Tobu.Sano",
+  "Tobu.Nikko",
+  "Jomo.Jomo",
+  "Joshin.Joshin",
+  "WataraseKeikoku.WataraseKeikoku"
+ ],
+ "colors": {
+  "JR-East.Agatsuma": "#2fb5c9",
+  "Tobu.Kiryu": "#ff7fb0",
+  "Tobu.Koizumi": "#ff9a7a",
+  "Tobu.KoizumiBranch": "#ffb59a",
+  "Tobu.Sano": "#e07bff",
+  "Joshin.Joshin": "#4f8dff",
+  "WataraseKeikoku.WataraseKeikoku": "#c96a5a",
+  "Tobu.Nikko": "#35d9c8"
+ },
+ "rivers": {
+  "利根川": 0.12,
+  "吾妻川": 0.08,
+  "渡良瀬川": 0.08,
+  "烏川": 0.08,
+  "碓氷川": 0.05,
+  "鏑川": 0.06,
+  "神流川": 0.06,
+  "片品川": 0.06,
+  "広瀬川": 0.05
+ },
+ "marks": [
+  [
+   "赤城山 1,828m",
+   139.1933,
+   36.5603,
+   0.3
+  ],
+  [
+   "榛名山 1,449m",
+   138.8511,
+   36.4767,
+   0.3
+  ],
+  [
+   "妙義山 1,104m",
+   138.7486,
+   36.2986,
+   0.3
+  ],
+  [
+   "浅間山 2,568m",
+   138.523,
+   36.4064,
+   0.3
+  ],
+  [
+   "谷川岳 1,977m",
+   138.93,
+   36.8344,
+   0.3
+  ],
+  [
+   "草津温泉",
+   138.5963,
+   36.6228,
+   0.15
+  ],
+  [
+   "富岡製糸場",
+   138.8878,
+   36.2553,
+   0.6
+  ],
+  [
+   "高崎白衣大観音",
+   138.9806,
+   36.3098,
+   1.0
+  ],
+  [
+   "群馬県庁",
+   139.0604,
+   36.3907,
+   0.95
+  ]
+ ],
+ "views": [
+  [
+   "takasaki",
+   "高崎・前橋",
+   139.03,
+   36.36,
+   13,
+   40,
+   10
+  ],
+  [
+   "tone",
+   "両毛・桐生",
+   139.33,
+   36.36,
+   15,
+   42,
+   -15
+  ],
+  [
+   "agatsuma",
+   "吾妻・草津",
+   138.75,
+   36.55,
+   17,
+   38,
+   -25
+  ],
+  [
+   "joetsu",
+   "上越線・谷川岳",
+   139.02,
+   36.68,
+   17,
+   36,
+   25
+  ]
+ ],
+ "say": [
+  "高崎などから、始発が動きだす",
+  "始発から、通勤・通学の列車が増えていく",
+  "朝。高崎・前橋のまわりがいちばんにぎわう",
+  "日中。街と、山あいの温泉地を結ぶ"
+ ],
+ "shinkansen": [
+  "joetsu",
+  "hokuriku"
+ ],
+ "desc": "群馬県を走る列車を、平日・土休日の時刻表で早送りする3D地図",
+ "key": "gunma",
+ "cruise": {
+  "JR-West": [
+   92,
+   1.1
+  ],
+  "OsakaMetro": [
+   56,
+   0.7
+  ],
+  "KyotoCity": [
+   58,
+   0.7
+  ],
+  "Hankyu": [
+   82,
+   1.0
+  ],
+  "Hanshin": [
+   75,
+   0.9
+  ],
+  "Keihan": [
+   78,
+   0.95
+  ],
+  "Kintetsu": [
+   80,
+   1.0
+  ],
+  "Nankai": [
+   78,
+   1.0
+  ],
+  "Other": [
+   45,
+   0.7
+  ]
+ },
+ "ops": {
+  "JR-East": "JR東日本",
+  "JR-West": "JR西日本",
+  "Tobu": "東武鉄道",
+  "Seibu": "西武鉄道",
+  "TokyoMetro": "東京メトロ",
+  "MIR": "第三セクター・私鉄",
+  "KantoRailway": "第三セクター・私鉄",
+  "KashimaRinkai": "第三セクター・私鉄",
+  "Hitachinaka": "第三セクター・私鉄",
+  "Moka": "第三セクター・私鉄",
+  "Jomo": "第三セクター・私鉄",
+  "Joshin": "第三セクター・私鉄",
+  "WataraseKeikoku": "第三セクター・私鉄",
+  "SaitamaRailway": "第三セクター・私鉄",
+  "Chichibu": "第三セクター・私鉄",
+  "SaitamaTransit": "第三セクター・私鉄",
+  "Kintetsu": "近畿日本鉄道",
+  "Keihan": "京阪電気鉄道",
+  "Hankyu": "阪急電鉄",
+  "Hanshin": "阪神電気鉄道",
+  "Nankai": "南海電気鉄道",
+  "OsakaMetro": "Osaka Metro・北大阪急行",
+  "KyotoCity": "京都市営地下鉄",
+  "Other": "その他の私鉄・モノレール"
+ },
+ "names": {
+  "JR-East.Takasaki": "JR高崎線",
+  "JR-East.Joetsu": "JR上越線",
+  "JR-East.Agatsuma": "JR吾妻線",
+  "JR-East.Ryomo": "JR両毛線",
+  "JR-East.Shinetsu": "JR信越本線",
+  "JR-East.Hachiko": "JR八高線",
+  "Tobu.Isesaki": "東武伊勢崎線",
+  "Tobu.Kiryu": "東武桐生線",
+  "Tobu.Koizumi": "東武小泉線",
+  "Tobu.KoizumiBranch": "東武小泉線（太田）",
+  "Tobu.Sano": "東武佐野線",
+  "Tobu.Nikko": "東武日光線",
+  "Jomo.Jomo": "上毛電鉄",
+  "Joshin.Joshin": "上信電鉄",
+  "WataraseKeikoku.WataraseKeikoku": "わたらせ渓谷鐵道"
+ }
+}
